@@ -1,0 +1,22 @@
+[project]
+name = "shellmate"
+version = "0.1.0"
+description = "Natural Language to Bash Command CLI using Google Gemini AI"
+authors = [
+    { name = "Your Name", email = "your.email@example.com" },
+]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "typer[all]",
+    "google-generativeai",
+    "python-dotenv",
+]
+
+[project.scripts]
+shellmate = "main:app"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
